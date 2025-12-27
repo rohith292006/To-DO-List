@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeoTask Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+  <div class="app">
+
+    <header class="header">
+      <div>
+        <h1>🚀 NeoTask <span>Pro</span></h1>
+        <p class="subtitle">Plan. Focus. Execute.</p>
+      </div>
+      <button id="themeBtn" class="icon-btn">🌙</button>
+    </header>
+
+    <input id="taskInput" class="task-input" placeholder="📝 What needs to be done?" />
+
+    <div class="controls">
+      <input type="date" id="dateInput">
+      <select id="priorityInput">
+        <option value="low">🟢 Low</option>
+        <option value="medium">🟡 Medium</option>
+        <option value="high">🟠 High</option>
+        <option value="sos">🔴 SOS</option>
+      </select>
+      <select id="repeatInput">
+        <option value="none">⏹ No Repeat</option>
+        <option value="daily">🔁 Daily</option>
+        <option value="weekly">📅 Weekly</option>
+      </select>
+    </div>
+
+    <button id="addBtn" class="primary-btn">➕ Add Task</button>
+
+    <div class="stats">
+      <div class="stat"><span>Total</span><b id="totalCount">0</b></div>
+      <div class="stat"><span>Pending</span><b id="pendingCount">0</b></div>
+      <div class="stat"><span>Done</span><b id="doneCount">0</b></div>
+    </div>
+
+    <div class="filters">
+      <button data-filter="all" class="active">📋 All</button>
+      <button data-filter="today">📅 Today</button>
+      <button data-filter="pending">⏳ Pending</button>
+      <button data-filter="completed">✅ Completed</button>
+    </div>
+
+    <section class="task-section">
+      <ul id="taskList"></ul>
+      <div id="emptyState" class="empty">📭 No tasks yet</div>
+    </section>
+
+    <footer class="footer">
+      <button id="clearBtn">🧹 Clear Completed</button>
+      <button id="exportBtn">⬇ Export</button>
+      <button id="importBtn">⬆ Import</button>
+      <input type="file" id="fileInput" hidden>
+    </footer>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
